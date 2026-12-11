@@ -1,0 +1,32 @@
+==========================================
+IIT BOMBAY WINTER PROJECT - I-1
+DAY-0 COMPLETION CHECK
+==========================================
+
+1. Crucible environment
+Selected environment: uart-pd
+
+2. OpenROAD-flow-scripts repository
+/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts
+d0e5b3c13e4bb9bdbd33493d5e87656dcae66384
+
+3. SKY130HD platform
+PASS: SKY130HD platform found
+
+4. GCD reference design final GDS
+PASS: GCD final GDS exists
+
+5. UART RTL source files
+PASS: uart.v found
+PASS: uart_tx.v found
+PASS: uart_rx.v found
+
+6. UART RTL compilation
+PASS: UART RTL compilation successful
+
+7. Final UART physical-design GDS
+PASS: UART final GDS exists
+
+==========================================
+END OF DAY-0 CHECK
+==========================================
