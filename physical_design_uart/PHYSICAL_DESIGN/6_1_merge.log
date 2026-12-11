@@ -1,0 +1,6 @@
+KLayout 0.28.16
+[INFO] Reporting cells prior to loading DEF ...
+	/home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+Elapsed time: 0:03.22[h:]min:sec. CPU time: user 2.16 sys 0.79 (91%). Peak memory: 382892KB.

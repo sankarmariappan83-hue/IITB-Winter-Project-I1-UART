@@ -1,0 +1,16 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/uart/base/2_2_floorplan_macro.odb
+read_sdc ./results/sky130hd/uart/base/2_1_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[INFO TAP-0005] Inserted 143 tapcells.
+Design area 4871 um^2 43% utilization.
+write_db ./results/sky130hd/uart/base/2_3_floorplan_tapcell.odb
+Elapsed time: 0:00.68[h:]min:sec. CPU time: user 0.27 sys 0.38 (95%). Peak memory: 125948KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_3_floorplan_tapcell  .odb          0        1     0.96      122 58ac6c0cbb

@@ -1,0 +1,16 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/uart/base/2_1_floorplan.odb
+read_sdc ./results/sky130hd/uart/base/2_1_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+No macros found: Skipping macro_placement
+Design area 4692 um^2 41% utilization.
+write_db ./results/sky130hd/uart/base/2_2_floorplan_macro.odb
+Elapsed time: 0:00.68[h:]min:sec. CPU time: user 0.51 sys 0.14 (95%). Peak memory: 126356KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+2_2_floorplan_macro    .odb          0        1     0.96      123 c106bff57c

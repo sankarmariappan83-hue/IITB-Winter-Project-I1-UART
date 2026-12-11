@@ -1,0 +1,92 @@
+OpenROAD 26Q3-771-g7cfb2105c9 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/uart/base/3_3_place_gp.odb
+read_sdc ./results/sky130hd/uart/base/2_floorplan.sdc
+source /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics -placement
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       604
+       10 |     +0.0% |       0 |       0 |             0 |       594
+       20 |     +0.0% |       0 |       0 |             0 |       584
+       30 |     +0.0% |       0 |       0 |             0 |       574
+       40 |     +0.0% |       0 |       0 |             0 |       564
+       50 |     +0.0% |       0 |       0 |             0 |       554
+       60 |     +0.0% |       0 |       0 |             0 |       544
+       70 |     +0.0% |       0 |       0 |             0 |       534
+       80 |     +0.0% |       0 |       0 |             0 |       524
+       90 |     +0.0% |       0 |       0 |             0 |       514
+      100 |     +0.0% |       0 |       0 |             0 |       504
+      110 |     +0.0% |       0 |       0 |             0 |       494
+      120 |     +0.0% |       0 |       0 |             0 |       484
+      130 |     +0.0% |       0 |       0 |             0 |       474
+      140 |     +0.0% |       0 |       0 |             0 |       464
+      150 |     +0.0% |       0 |       0 |             0 |       454
+      160 |     +0.0% |       0 |       0 |             0 |       444
+      170 |     +0.0% |       0 |       0 |             0 |       434
+      180 |     +0.0% |       0 |       0 |             0 |       424
+      190 |     +0.0% |       0 |       0 |             0 |       414
+      200 |     +0.0% |       0 |       0 |             0 |       404
+      210 |     +0.0% |       0 |       0 |             0 |       394
+      220 |     +0.0% |       0 |       0 |             0 |       384
+      230 |     +0.0% |       0 |       0 |             0 |       374
+      240 |     +0.0% |       0 |       0 |             0 |       364
+      250 |     +0.0% |       0 |       0 |             0 |       354
+      260 |     +0.0% |       0 |       0 |             0 |       344
+      270 |     +0.0% |       0 |       0 |             0 |       334
+      280 |     +0.0% |       0 |       0 |             0 |       324
+      290 |     +0.0% |       0 |       0 |             0 |       314
+      300 |     +0.0% |       0 |       0 |             0 |       304
+      310 |     +0.0% |       0 |       0 |             0 |       294
+      320 |     +0.0% |       0 |       0 |             0 |       284
+      330 |     +0.0% |       0 |       0 |             0 |       274
+      340 |     +0.0% |       0 |       0 |             0 |       264
+      350 |     +0.0% |       0 |       0 |             0 |       254
+      360 |     +0.0% |       0 |       0 |             0 |       244
+      370 |     +0.0% |       0 |       0 |             0 |       234
+      380 |     +0.0% |       0 |       0 |             0 |       224
+      390 |     +0.0% |       0 |       0 |             0 |       214
+      400 |     +0.0% |       0 |       0 |             0 |       204
+      410 |     +0.0% |       0 |       0 |             0 |       194
+      420 |     +0.0% |       0 |       0 |             0 |       184
+      430 |     +0.0% |       0 |       0 |             0 |       174
+      440 |     +0.0% |       0 |       0 |             0 |       164
+      450 |     +0.0% |       0 |       0 |             0 |       154
+      460 |     +0.0% |       0 |       0 |             0 |       144
+      470 |     +0.0% |       0 |       0 |             0 |       134
+      480 |     +0.0% |       0 |       0 |             0 |       124
+      490 |     +0.0% |       0 |       0 |             0 |       114
+      500 |     +0.0% |       0 |       0 |             0 |       104
+      510 |     +0.0% |       0 |       0 |             0 |        94
+      520 |     +0.0% |       0 |       0 |             0 |        84
+      530 |     +0.0% |       0 |       0 |             0 |        74
+      540 |     +0.0% |       0 |       0 |             0 |        64
+      550 |     +0.0% |       0 |       0 |             0 |        54
+      560 |     +0.0% |       0 |       0 |             0 |        44
+      570 |     +0.0% |       0 |       0 |             0 |        34
+      580 |     +0.0% |       0 |       0 |             0 |        24
+      590 |     +0.0% |       0 |       0 |             0 |        14
+      600 |     +0.0% |       0 |       0 |             0 |         4
+    final |     +0.0% |       0 |       0 |             0 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0504] Runtime: 0.13s
+Floating nets: 
+Report metrics stage 3, resizer...
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 5235 um^2 46% utilization.
+Instance count before 708, after 708
+Pin count before 2012, after 2012
+write_db ./results/sky130hd/uart/base/3_4_place_resized.odb
+Elapsed time: 0:01.47[h:]min:sec. CPU time: user 0.95 sys 0.46 (96%). Peak memory: 146068KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb          1        1     0.96      142 8f091ff878
