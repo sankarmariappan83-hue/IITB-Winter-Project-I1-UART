@@ -1,0 +1,31 @@
+========================================
+IIT BOMBAY WINTER PROJECT - TOOL SETUP
+========================================
+
+OPERATING SYSTEM
+Ubuntu 24.04.5 LTS
+
+CRUCIBLE ENVIRONMENT
+Environment: uart-pd
+OpenROAD executable:
+/home/vksankar18/Crucible/tools/openroad/26Q3-771-g7cfb2105c9/tool_bin/openroad
+
+YOSYS
+Yosys 0.71+230 (git sha1 f144d5186, Release, Clang /usr/bin/clang++ 21.1.8)
+
+ICARUS VERILOG
+Icarus Verilog version 14.0 (devel) (s20260301-1478-g7a93fe4ab-dirty)
+
+
+KLAYOUT
+KLayout 0.28.16
+
+OPENROAD
+26Q3-771-g7cfb2105c9 
+
+ORFS GIT COMMIT
+d0e5b3c13e4bb9bdbd33493d5e87656dcae66384
+
+========================================
+TOOL VERSION RECORD COMPLETED
+========================================

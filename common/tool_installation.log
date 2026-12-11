@@ -1,0 +1,31 @@
+==========================================
+TOOL INSTALLATION RECORD
+IIT BOMBAY WINTER PROJECT
+==========================================
+
+1. Operating System
+Ubuntu 24.04.5 LTS
+
+2. Crucible
+Installation directory: /home/vksankar18/Crucible
+STATUS: Installation directory found
+
+3. OSS CAD Suite
+Installation directory: /home/vksankar18/tools/oss-cad-suite
+STATUS: Installation directory found
+
+4. OpenROAD-flow-scripts
+Repository: /home/vksankar18/VLSI_Projects/OpenROAD-flow-scripts
+STATUS: Repository found
+
+5. Installed tools
+/usr/bin/iverilog
+/usr/bin/klayout
+/usr/bin/git
+
+6. Crucible OpenROAD
+STATUS: OpenROAD executable found
+
+==========================================
+TOOL INSTALLATION CHECK COMPLETED
+==========================================
