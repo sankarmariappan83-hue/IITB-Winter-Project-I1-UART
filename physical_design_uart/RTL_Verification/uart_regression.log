@@ -1,0 +1,15 @@
+
+======================================
+UART PHYSICAL DESIGN - RTL REGRESSION
+======================================
+F1 PASS: Reset verification
+F2 PASS: UART TX byte 0xa5
+F3 PASS: UART RX byte 0x3c
+F4 PASS: 256-byte UART loopback, zero mismatches
+F5 PASS: UART framing error detected
+F6 PASS: UART overrun error detected
+
+======================================
+ALL UART RTL TESTS COMPLETED
+======================================
+/home/vksankar18/IITB_Winter_Project_I1/I1_Physical_Design_UART/RTL_Verification/uart_physical_tb.v:291: $finish called at 214226000 (1ps)
